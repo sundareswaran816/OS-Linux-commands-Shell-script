@@ -43,28 +43,28 @@ s.n. dasgupta
 cat < file1
 ## OUTPUT
 
-<img width="2170" height="725" alt="image1" src="https://github.com/user-attachments/assets/ebfa066a-fd79-4e75-8fdd-beb714ce438c" />
+<img width="2170" height="725" alt="image" src="https://github.com/user-attachments/assets/ae035289-717a-46dc-ba83-71124a6e50c5" />
 
 
 cat < file2
 ## OUTPUT
 
-<img width="2171" height="724" alt="image2" src="https://github.com/user-attachments/assets/65798f4d-54e7-497a-bede-eccb634edcf1" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/191ce105-3f67-4a40-a4a2-3187c356ae70" />
 
 # Comparing Files
 cmp file1 file2
+
 ## OUTPUT
- <img width="2171" height="724" alt="image3" src="https://github.com/user-attachments/assets/a98cd896-8797-4941-bd6a-f25c56efc2b2" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/dd95a56c-ac81-487f-9203-2e921bca4c50" />
 comm file1 file2
- ## OUTPUT
 
-<img width="2172" height="724" alt="image4" src="https://github.com/user-attachments/assets/5832ab2c-69ab-4eb6-9ef1-10519b0a00ae" />
-
-
- 
-diff file1 file2
 ## OUTPUT
-<img width="1537" height="1023" alt="image5" src="https://github.com/user-attachments/assets/c928bdc6-00ef-4924-83ec-7c7643e9a0ee" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/9bd39398-b43e-4c2f-a2c9-1deb744c3bad" />
+diff file1 file2
+
+## OUTPUT
+<img width="1538" height="1023" alt="image" src="https://github.com/user-attachments/assets/1615dc68-5d17-473c-b740-10133ca1423a" />
+
 #Filters
 
 ### Create the following files file11, file22 as follows:
@@ -86,20 +86,15 @@ cat > file22
 
 cut -c1-3 file11
 ## OUTPUT
-
-
-<img width="1859" height="846" alt="image6" src="https://github.com/user-attachments/assets/66d7dde5-60f5-41b1-ade4-b0c7f7d1df0c" />
-
+<img width="1859" height="846" alt="image" src="https://github.com/user-attachments/assets/ec168d0b-8fda-4aaa-b463-1e5fe5d376b2" />
 cut -d "|" -f 1 file22
+
 ## OUTPUT
-
-
 <img width="1859" height="846" alt="image7" src="https://github.com/user-attachments/assets/fd9bd5c7-82b4-403f-b536-ca710835c832" />
 cut -d "|" -f 2 file22
+
 ## OUTPUT
 <img width="2170" height="725" alt="image8" src="https://github.com/user-attachments/assets/e246c7a5-bb4a-4f04-93da-192da09f1586" />
-
-
 cat < newfile 
 ```
 Hello world
@@ -109,49 +104,33 @@ hello world
 cat > newfile 
 Hello world
 hello world
- 
 grep Hello newfile 
+
 ## OUTPUT
 <img width="1724" height="912" alt="image9" src="https://github.com/user-attachments/assets/c8f42d83-0435-40b0-912c-662a8770b793" />
-
-
-
-
 grep hello newfile 
+
 ## OUTPUT
-
-
 <img width="1827" height="861" alt="image10" src="https://github.com/user-attachments/assets/b9b26df5-837e-4425-98d4-0e229587fc59" />
-
-
-
 grep -v hello newfile 
+
 ## OUTPUT
 <img width="1863" height="844" alt="image11" src="https://github.com/user-attachments/assets/6d0d8fab-6c11-4175-9300-5659b1eb4969" />
-
 cat newfile | grep -i "hello"
+
 ## OUTPUT
-
-
 <img width="1745" height="901" alt="image12" src="https://github.com/user-attachments/assets/9b166456-a219-4fb9-a00c-63c2460400ee" />
-
-
-
 cat newfile | grep -i -c "hello"
-## OUTPUT
 
+## OUTPUT
 <img width="1828" height="860" alt="image13" src="https://github.com/user-attachments/assets/72f3f236-f72f-4b17-8eea-7f4a458867f1" />
-
-
 grep -R ubuntu /etc
-## OUTPUT
 
+## OUTPUT
 <img width="1658" height="949" alt="image14" src="https://github.com/user-attachments/assets/da85c805-2885-4e25-a63b-967840a89b96" />
-
-
 grep -w -n world newfile   
-## OUTPUT
 
+## OUTPUT
 <img width="1692" height="930" alt="image15" src="https://github.com/user-attachments/assets/861ddd17-a8bb-40fd-8c6d-096d24a4f62e" />
 cat < newfile 
 ```
